@@ -21,7 +21,7 @@
 <body>
 <main>
 <h1>PazPlay</h1>
-<p class="muted">Última actualización / Last updated / Última atualização: 23/11/2026</p>
+<p class="muted">Última actualización / Last updated / Última atualização: 04/12/2026</p>
 <nav><a href="#es">Español</a><a href="#en">English</a><a href="#pt">Português</a></nav>
 
 <!-- ============================== ESPAÑOL ============================== -->
@@ -35,9 +35,13 @@ provee canales, películas, series ni listas.</strong> Cada persona agrega sus p
       La contraseña se guarda cifrada con una clave protegida por el sistema Android (Android Keystore).</li>
   <li>Favoritos, canales recientes, avance de películas y series ("Seguir viendo") y tus ajustes.</li>
   <li>El PIN de control parental, guardado como un código irreversible (hash), nunca como texto.</li>
+  <li>Recordatorios de programas de la guía y las categorías marcadas para el modo chicos.</li>
 </ul>
 <p>Todo esto queda <strong>solo en tu equipo</strong>. No se envía a PazPlay, no se sube a ninguna nube y no se incluye en las
 copias de seguridad de Android. Se borra al eliminar la lista, al borrar los datos de la app o al desinstalarla.</p>
+<p>Si usás "Guardar respaldo" (Ajustes → Respaldo), la app arma un archivo con tus listas, favoritos y ajustes y lo guarda
+donde vos elijas (en la tele, lo bajás al celular por el wifi de tu casa). Por defecto no incluye contraseñas ni links de
+listas; si elegís incluirlos, van cifrados con una clave que ponés vos. Ese archivo no se envía a PazPlay.</p>
 
 <h3>Con quién se conecta la app</h3>
 <p>PazPlay se conecta únicamente a los servidores que vos agregás (para bajar la lista, la guía de programación, las
@@ -59,12 +63,22 @@ tu dirección IP ni tu ubicación. El envío va cifrado (HTTPS) y los reportes s
 <p>Si usás el botón para transmitir a la tele, se usa Google Cast, de Google: la tele recibe el link del video y lo pide
 directamente al servidor de tu lista. Google Cast puede enviar a Google datos técnicos de uso según la
 <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
+<p>También podés transmitir a teles con DLNA (Samsung, LG, Sony y otras): el celular le manda a la tele, por el wifi de tu
+casa, el link del video (que puede incluir el usuario y la contraseña de tu lista), y la tele lo pide directamente al
+servidor de tu lista. Eso no pasa por internet ni por PazPlay.</p>
 <p>En la tele, mientras está abierta la pantalla "Agregar lista", la app atiende una página solo dentro del wifi de tu casa
 para que cargues la lista desde el celular. Lo que escribís ahí va directo a la tele, no pasa por internet ni por PazPlay,
 y la página se apaga al salir de esa pantalla.</p>
 
+<h3>"Seguir mirando" en Android TV y Google TV</h3>
+<p>En Android TV y Google TV, PazPlay pone en la fila "Seguir mirando" del inicio de la tele las películas y series que
+dejaste a medias (título, imagen y avance). Esa información la guarda el sistema de la tele, que la usa según sus propias
+políticas; podés sacar una tarjeta desde esa fila. En Fire TV no se usa.</p>
+
 <h3>Permisos</h3>
-<p>La app solo pide acceso a internet y al estado de la conexión. No pide acceso a tus archivos, contactos, ubicación,
+<p>La app pide acceso a internet y al estado de la conexión. La versión que se instala desde GitHub pide además permiso
+para instalar sus propias actualizaciones (Android te lo pregunta la primera vez), y en Android TV y Google TV, permiso para
+mostrar la fila "Seguir mirando". No pide acceso a tus archivos, contactos, ubicación,
 cámara ni micrófono. Para abrir una lista desde un archivo se usa el selector de archivos del sistema, que solo da acceso
 al archivo que elegís.</p>
 
@@ -87,9 +101,14 @@ provide any channels, movies, series or playlists.</strong> Each person adds the
       The password is stored encrypted with a key protected by the Android system (Android Keystore).</li>
   <li>Favorites, recent channels, movie and series progress ("Continue watching") and your settings.</li>
   <li>The parental control PIN, stored as an irreversible code (hash), never as plain text.</li>
+  <li>Program guide reminders and the categories marked for kids mode.</li>
 </ul>
 <p>All of this stays <strong>only on your device</strong>. It is not sent to PazPlay, not uploaded to any cloud and not
 included in Android backups. It is deleted when you remove the playlist, clear the app's data or uninstall it.</p>
+<p>If you use "Save backup" (Settings → Backup), the app creates a file with your playlists, favorites and settings and saves
+it wherever you choose (on a TV, you download it to your phone over your home Wi-Fi). By default it does not include
+passwords or playlist links; if you choose to include them, they are encrypted with a key you set. That file is not sent
+to PazPlay.</p>
 
 <h3>Who the app connects to</h3>
 <p>PazPlay only connects to the servers you add (to download the playlist, the program guide, images and videos). Those
@@ -111,12 +130,22 @@ or shared with anyone else.</p>
 <p>If you use the cast button, Google Cast (by Google) is used: the TV receives the video link and requests it directly
 from your playlist server. Google Cast may send technical usage data to Google under the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>You can also cast to DLNA TVs (Samsung, LG, Sony and others): your phone sends the video link to the TV over your home
+Wi-Fi (the link may include your playlist username and password), and the TV requests it directly from your playlist
+server. This does not go through the internet or PazPlay.</p>
 <p>On the TV, while the "Add playlist" screen is open, the app serves a page only inside your home Wi-Fi so you can add the
 playlist from your phone. What you type there goes straight to the TV, not through the internet or PazPlay, and the page
 turns off when you leave that screen.</p>
 
+<h3>"Play Next" on Android TV and Google TV</h3>
+<p>On Android TV and Google TV, PazPlay adds the movies and series you left unfinished (title, image and progress) to the
+"Play Next" row on the TV home screen. That information is stored by the TV system, which uses it under its own policies;
+you can remove a card from that row. It is not used on Fire TV.</p>
+
 <h3>Permissions</h3>
-<p>The app only requests internet access and network state. It does not request access to your files, contacts, location,
+<p>The app requests internet access and network state. The version installed from GitHub also requests permission to
+install its own updates (Android asks you the first time), and on Android TV and Google TV, permission to show the "Play
+Next" row. It does not request access to your files, contacts, location,
 camera or microphone. To open a playlist from a file, the system file picker is used, which only gives access to the file
 you choose.</p>
 
@@ -139,9 +168,14 @@ fornece canais, filmes, séries nem listas.</strong> Cada pessoa adiciona as sua
       A senha é guardada criptografada com uma chave protegida pelo sistema Android (Android Keystore).</li>
   <li>Favoritos, canais recentes, progresso de filmes e séries ("Continuar assistindo") e suas configurações.</li>
   <li>O PIN do controle dos pais, guardado como um código irreversível (hash), nunca como texto.</li>
+  <li>Lembretes de programas do guia e as categorias marcadas para o modo infantil.</li>
 </ul>
 <p>Tudo isso fica <strong>somente no seu aparelho</strong>. Não é enviado ao PazPlay, não vai para nenhuma nuvem e não entra
 nos backups do Android. É apagado ao remover a lista, limpar os dados do app ou desinstalá-lo.</p>
+<p>Se você usar "Salvar backup" (Configurações → Backup), o app cria um arquivo com suas listas, favoritos e configurações e
+o salva onde você escolher (na TV, você o baixa no celular pelo Wi-Fi da sua casa). Por padrão não inclui senhas nem links
+de listas; se você escolher incluí-los, vão criptografados com uma chave definida por você. Esse arquivo não é enviado ao
+PazPlay.</p>
 
 <h3>Com quem o app se conecta</h3>
 <p>O PazPlay se conecta somente aos servidores que você adiciona (para baixar a lista, o guia de programação, as imagens
@@ -163,12 +197,22 @@ são guardados. O envio é criptografado (HTTPS) e os relatórios são apagados 
 <p>Se você usar o botão de transmitir, é usado o Google Cast, do Google: a TV recebe o link do vídeo e o pede
 diretamente ao servidor da sua lista. O Google Cast pode enviar ao Google dados técnicos de uso conforme a
 <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+<p>Você também pode transmitir para TVs com DLNA (Samsung, LG, Sony e outras): o celular envia à TV, pelo Wi-Fi da sua casa,
+o link do vídeo (que pode incluir o usuário e a senha da sua lista), e a TV o pede diretamente ao servidor da sua lista.
+Isso não passa pela internet nem pelo PazPlay.</p>
 <p>Na TV, enquanto a tela "Adicionar lista" está aberta, o app atende uma página só dentro do Wi-Fi da sua casa para você
 adicionar a lista pelo celular. O que você digita ali vai direto para a TV, sem passar pela internet nem pelo PazPlay, e a
 página se desliga ao sair dessa tela.</p>
 
+<h3>"Continuar assistindo" no Android TV e Google TV</h3>
+<p>No Android TV e no Google TV, o PazPlay coloca na fileira "Continuar assistindo" da tela inicial da TV os filmes e séries
+que você deixou pela metade (título, imagem e progresso). Essa informação é guardada pelo sistema da TV, que a usa conforme
+as suas próprias políticas; você pode remover um cartão dessa fileira. Não é usado no Fire TV.</p>
+
 <h3>Permissões</h3>
-<p>O app só pede acesso à internet e ao estado da conexão. Não pede acesso aos seus arquivos, contatos, localização,
+<p>O app pede acesso à internet e ao estado da conexão. A versão instalada pelo GitHub pede também permissão para instalar
+as suas próprias atualizações (o Android pergunta na primeira vez) e, no Android TV e no Google TV, permissão para mostrar a
+fileira "Continuar assistindo". Não pede acesso aos seus arquivos, contatos, localização,
 câmera nem microfone. Para abrir uma lista a partir de um arquivo, é usado o seletor de arquivos do sistema, que só dá
 acesso ao arquivo escolhido.</p>
 
